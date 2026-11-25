@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#bgGrad)"/>
+  <rect x="190" y="25" width="220" height="310" rx="12" fill="#ffffff" stroke="#ede9fe" stroke-width="4"/>
+  <rect x="205" y="40" width="190" height="110" rx="8" fill="#e0e7ff"/>
+  <circle cx="300" cy="95" r="35" fill="#6366f1"/>
+  <text x="300" y="180" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#312e81" text-anchor="middle">ANNUAL FESTIVAL</text>
+  <text x="300" y="202" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">กิจกรรมเปิดบ้านชมรม 2026</text>
+  <rect x="220" y="225" width="160" height="2" fill="#e5e7eb"/>
+  <text x="300" y="250" font-family="Arial, sans-serif" font-size="11" fill="#4b5563" text-anchor="middle">วันที่ 25-28 พฤศจิกายน 2569</text>
+  <rect x="240" y="275" width="120" height="32" rx="16" fill="#7c3aed"/>
+  <text x="300" y="296" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">ลงทะเบียนฟรี</text>
+</svg>

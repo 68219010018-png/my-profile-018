@@ -1,0 +1,448 @@
+/* ==========================================================================
+   1. Base & Reset
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: #60a5ff;
+    color: #172033;
+    font-family: Arial, sans-serif;
+}
+
+/* ==========================================================================
+   2. Profile Card Layout
+   ========================================================================== */
+.profile-card {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(15, 39, 71, 0.12);
+    line-height: 1.8;
+}
+
+/* ==========================================================================
+   3. Avatar & Profile Header
+   ========================================================================== */
+.profile-image {
+    display: block;
+    width: 175px;
+    height: 175px;
+    margin: 0 auto 20px;
+    border: 5px solid #587000;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+h1 {
+    margin: 20px 0;
+    color: #2563eb;
+    font-size: 38px;
+    line-height: 1.3;
+    text-align: center;
+}
+
+
+    .profile-card>p,
+    .profile-header>p {
+        margin: 16px 0;
+        font-size: 20px;
+    }
+
+    /* ==========================================================================
+   4. Motto Section (คติประจำใจ)
+   ========================================================================== */
+    .mott {
+        margin: 24px 0 18px;
+        padding: 20px;
+        border-left: 5px solid #2563eb;
+        border-radius: 10px;
+        background: #eaf2ff;
+    }
+
+    .mott h2 {
+        margin: 12px 0;
+        font-size: 26px;
+    }
+
+    .mott p {
+        margin: 12px 0;
+        font-size: 20px;
+    }
+
+    /* ==========================================================================
+   5. Buttons & Greeting Section (ปุ่มทักทาย)
+   ========================================================================== */
+    button {
+        margin-top: 0;
+        padding: 12px 28px;
+        border: 0;
+        border-radius: 10px;
+        background: #2563eb;
+        color: #ffffff;
+        font-size: 18px;
+        cursor: pointer;
+        transition: background 0.2s ease;
+    }
+
+    button:hover {
+        background: #1d4ed8;
+    }
+
+    button:focus-visible {
+        outline: 3px solid #93c5fd;
+        outline-offset: 3px;
+    }
+
+    .greeting-section {
+        margin-top: 10px;
+    }
+
+    #greetingMessage {
+        margin-top: 12px;
+        font-size: 18px;
+    }
+
+    /* ==========================================================================
+   6. Projects Section & Filter Controls (ระบบกรองผลงาน)
+   ========================================================================== */
+    .projects-section {
+        margin-top: 36px;
+        padding-top: 28px;
+        border-top: 2px dashed #bfdbfe;
+    }
+
+    .projects-section h2 {
+        margin: 0 0 18px;
+        color: #1e40af;
+        font-size: 26px;
+    }
+
+    .filter-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 24px;
+    }
+
+    .filter-btn {
+        padding: 8px 20px;
+        border: 1px solid #bfdbfe;
+        border-radius: 20px;
+        background: #eff6ff;
+        color: #1d4ed8;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.25s ease;
+    }
+
+    .filter-btn:hover {
+        background: #dbeafe;
+        border-color: #93c5fd;
+        color: #1e40af;
+    }
+
+    .filter-btn.active {
+        background: #2563eb;
+        color: #ffffff;
+        border-color: #2563eb;
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    }
+
+    .filter-btn.active:hover {
+        background: #1d4ed8;
+    }
+
+    /* ==========================================================================
+   7. Project Cards & Grid Layout (รายการผลงาน)
+   ========================================================================== */
+    .project-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+    }
+
+    .project-card {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 14px;
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        animation: fadeIn 0.3s ease-in-out;
+    }
+
+    .project-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(37, 99, 235, 0.12);
+        border-color: #93c5fd;
+    }
+
+    .project-card.hidden {
+        display: none;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(6px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .project-thumb {
+        width: 100%;
+        height: 160px;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        background: #e2e8f0;
+        object-fit: cover;
+        margin-bottom: 14px;
+    }
+
+    .project-title {
+        margin: 0 0 8px;
+        color: #0f172a;
+        font-size: 19px;
+        line-height: 1.4;
+    }
+
+    .project-desc {
+        margin: 0 0 16px;
+        color: #475569;
+        font-size: 14px;
+        line-height: 1.6;
+        flex-grow: 1;
+    }
+
+    /* ปุ่มดูรายละเอียดในการ์ด */
+    .btn-details {
+        margin-top: auto;
+        padding: 10px 18px;
+        background: #2563eb;
+        color: #ffffff;
+        font-size: 15px;
+        font-weight: 600;
+        border: 0;
+        border-radius: 8px;
+        cursor: pointer;
+        text-align: center;
+        transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-details:hover {
+        background: #1d4ed8;
+        box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+        transform: translateY(-1px);
+    }
+
+    /* ==========================================================================
+   8. Category Badges (แท็กหมวดหมู่)
+   ========================================================================== */
+    .project-tag {
+        align-self: flex-start;
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 6px;
+        font-size: 13px;
+        font-weight: 600;
+        line-height: 1.4;
+        margin-bottom: 10px;
+    }
+
+    .tag-web {
+        background: #dbeafe;
+        color: #1d4ed8;
+    }
+
+    .tag-app {
+        background: #dcfce7;
+        color: #15803d;
+    }
+
+    .tag-design {
+        background: #fef3c7;
+        color: #b45309;
+    }
+
+    /* ==========================================================================
+   9. Modal Dialog (หน้าต่างรายละเอียดผลงาน)
+   ========================================================================== */
+    .modal {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        z-index: 1000;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.25s ease, visibility 0.25s ease;
+    }
+
+    .modal.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .modal-overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(15, 23, 42, 0.65);
+        backdrop-filter: blur(4px);
+    }
+
+    .modal-container {
+        position: relative;
+        width: 100%;
+        max-width: 620px;
+        max-height: 90vh;
+        background: #ffffff;
+        border-radius: 20px;
+        overflow-y: auto;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+        z-index: 1001;
+        transform: scale(0.92);
+        transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .modal.active .modal-container {
+        transform: scale(1);
+    }
+
+    .modal-close {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        width: 38px;
+        height: 38px;
+        padding: 0;
+        border: 1px solid #e2e8f0;
+        border-radius: 50%;
+        background: #ffffff;
+        color: #475569;
+        font-size: 26px;
+        line-height: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+        z-index: 10;
+        transition: background 0.2s, color 0.2s, transform 0.2s;
+    }
+
+    .modal-close:hover {
+        background: #fee2e2;
+        color: #ef4444;
+        border-color: #fca5a5;
+        transform: rotate(90deg);
+    }
+
+    .modal-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .modal-image-wrapper {
+        width: 100%;
+        height: 260px;
+        background: #f1f5f9;
+        overflow: hidden;
+        border-radius: 20px 20px 0 0;
+    }
+
+    .modal-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .modal-info {
+        padding: 24px 28px 30px;
+    }
+
+    .modal-info .project-tag {
+        margin-bottom: 12px;
+    }
+
+    .modal-title {
+        margin: 0 0 14px;
+        color: #0f172a;
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    .modal-desc {
+        margin: 0;
+        color: #334155;
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    /* ==========================================================================
+   10. Responsive Design (Media Queries)
+   ========================================================================== */
+    @media (max-width: 600px) {
+        body {
+            padding: 16px;
+        }
+
+        .profile-card {
+            padding: 24px 20px;
+        }
+
+        h1 {
+            font-size: 30px;
+        }
+
+        .profile-card>p,
+        .profile-header>p,
+        .mott p {
+            font-size: 18px;
+        }
+
+        .project-list {
+            grid-template-columns: 1fr;
+        }
+
+        .filter-btn {
+            padding: 7px 15px;
+            font-size: 14px;
+        }
+
+        .modal {
+            padding: 12px;
+        }
+
+        .modal-image-wrapper {
+            height: 190px;
+        }
+
+        .modal-info {
+            padding: 20px;
+        }
+
+        .modal-title {
+            font-size: 20px;
+        }
+
+        .modal-desc {
+            font-size: 14px;
+        }
+    }

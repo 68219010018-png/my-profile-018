@@ -10,6 +10,16 @@
 </head>
 
 <body>
+    <!-- แถบเมนูนำทางหลัก (Main Navigation) -->
+    <nav class="main-nav" aria-label="เมนูหลัก">
+        <a href="index.html" class="nav-brand">My Profile</a>
+        <div class="nav-links">
+            <a href="index.html" class="nav-link active" aria-current="page">หน้าแรก</a>
+            <a href="index.html#projects" class="nav-link">ผลงาน</a>
+            <a href="register.html" class="nav-link nav-register">สมัครสมาชิก</a>
+        </div>
+    </nav>
+
     <main class="profile-card">
         <!-- ข้อมูลส่วนตัว (Profile Header) -->
         <header class="profile-header">
@@ -33,7 +43,7 @@
         </section>
 
         <!-- ส่วนระบบกรองและแสดงผลงาน (Project Filter & Portfolio) -->
-        <section class="projects-section">
+        <section class="projects-section" id="projects">
             <h2>ผลงานของฉัน (Projects)</h2>
 
             <!-- ปุ่มเลือกหมวดหมู่ผลงาน -->
@@ -46,89 +56,101 @@
 
             <!-- รายการการ์ดผลงาน -->
             <div class="project-list" id="projectList">
-                    <article class="project-card" data-category="web" data-title="เว็บไซต์พอร์ตโฟลิโอส่วนตัว"
-                        data-category-label="เว็บไซต์" data-category-class="tag-web"
-                        data-image="images/project-portfolio.svg"
-                        data-desc="เว็บไซต์แนะนำตัวเองและรวบรวมผลงานการพัฒนาเว็บ ออกแบบโครงสร้างด้วย HTML5, ตกแต่งความสวยงามด้วย CSS3 พร้อมรองรับ Responsive Design สำหรับทุกขนาดหน้าจอ และใช้ JavaScript ในการจัดการระบบทักทาย การกรองผลงาน และหน้าต่างแสดงรายละเอียดผลงานแบบไดนามิก">
-                        <img src="images/project-portfolio.svg" alt="เว็บไซต์พอร์ตโฟลิโอส่วนตัว" class="project-thumb">
-                        <span class="project-tag tag-web">เว็บไซต์</span>
-                        <h3 class="project-title">เว็บไซต์พอร์ตโฟลิโอส่วนตัว</h3>
-                        <p class="project-desc">เว็บไซต์แนะนำตัวเองและแสดงผลงาน พัฒนาด้วย HTML, CSS และ JavaScript
-                            รองรับการแสดงผลทุกอุปกรณ์</p>
-                        <button type="button" class="btn-details">ดูรายละเอียด</button>
-                    </article>
+                <!-- ชิ้นที่ 1: เว็บไซต์พอร์ตโฟลิโอส่วนตัว -->
+                <article class="project-card"
+                    data-category="web"
+                    data-title="เว็บไซต์พอร์ตโฟลิโอส่วนตัว"
+                    data-category-label="เว็บไซต์"
+                    data-category-class="tag-web"
+                    data-image="images/project-portfolio.svg"
+                    data-desc="เว็บไซต์แนะนำตัวเองและรวบรวมผลงานการพัฒนาเว็บ ออกแบบโครงสร้างด้วย HTML5, ตกแต่งความสวยงามด้วย CSS3 พร้อมรองรับ Responsive Design สำหรับทุกขนาดหน้าจอ และใช้ JavaScript ในการจัดการระบบทักทาย การกรองผลงาน และหน้าต่างแสดงรายละเอียดผลงานแบบไดนามิก">
+                    <img src="images/project-portfolio.svg" alt="เว็บไซต์พอร์ตโฟลิโอส่วนตัว" class="project-thumb">
+                    <span class="project-tag tag-web">เว็บไซต์</span>
+                    <h3 class="project-title">เว็บไซต์พอร์ตโฟลิโอส่วนตัว</h3>
+                    <p class="project-desc">เว็บไซต์แนะนำตัวเองและแสดงผลงาน พัฒนาด้วย HTML, CSS และ JavaScript รองรับการแสดงผลทุกอุปกรณ์</p>
+                    <button type="button" class="btn-details">ดูรายละเอียด</button>
+                </article>
 
-                        <article class="project-card" data-category="web" data-title="ระบบร้านค้าออนไลน์ (E-Commerce)"
-                            data-category-label="เว็บไซต์" data-category-class="tag-web"
-                            data-image="images/project-ecommerce.svg"
-                            data-desc="พัฒนาระบบร้านค้าออนไลน์จำลองเพื่อการเรียนรู้ ประกอบด้วยระบบแคตตาล็อกสินค้า การค้นหาและกรองสินค้าตามประเภท ระบบตะกร้าสินค้า (Shopping Cart) การคำนวณราคารวมและส่วนลด รวมถึงหน้าสรุปรายการสั่งซื้อที่ใช้งานง่ายและเป็นระเบียบ">
-                            <img src="images/project-ecommerce.svg" alt="ระบบร้านค้าออนไลน์" class="project-thumb">
-                            <span class="project-tag tag-web">เว็บไซต์</span>
-                            <h3 class="project-title">ระบบร้านค้าออนไลน์ (E-Commerce)</h3>
-                            <p class="project-desc">ระบบสั่งซื้อสินค้าออนไลน์ พร้อมฟังก์ชันค้นหา หมวดหมู่สินค้า
-                                ตะกร้าสินค้า และสรุปยอด</p>
-                            <button type="button" class="btn-details">ดูรายละเอียด</button>
-                        </article>
+                <!-- ชิ้นที่ 2: ระบบร้านค้าออนไลน์ -->
+                <article class="project-card"
+                    data-category="web"
+                    data-title="ระบบร้านค้าออนไลน์ (E-Commerce)"
+                    data-category-label="เว็บไซต์"
+                    data-category-class="tag-web"
+                    data-image="images/project-ecommerce.svg"
+                    data-desc="พัฒนาระบบร้านค้าออนไลน์จำลองเพื่อการเรียนรู้ ประกอบด้วยระบบแคตตาล็อกสินค้า การค้นหาและกรองสินค้าตามประเภท ระบบตะกร้าสินค้า (Shopping Cart) การคำนวณราคารวมและส่วนลด รวมถึงหน้าสรุปรายการสั่งซื้อที่ใช้งานง่ายและเป็นระเบียบ">
+                    <img src="images/project-ecommerce.svg" alt="ระบบร้านค้าออนไลน์" class="project-thumb">
+                    <span class="project-tag tag-web">เว็บไซต์</span>
+                    <h3 class="project-title">ระบบร้านค้าออนไลน์ (E-Commerce)</h3>
+                    <p class="project-desc">ระบบสั่งซื้อสินค้าออนไลน์ พร้อมฟังก์ชันค้นหา หมวดหมู่สินค้า ตะกร้าสินค้า และสรุปยอด</p>
+                    <button type="button" class="btn-details">ดูรายละเอียด</button>
+                </article>
 
-                            <article class="project-card" data-category="app" data-title="แอปสมุดบันทึก (Note App)"
-                                data-category-label="แอปพลิเคชัน" data-category-class="tag-app"
-                                data-image="images/project-note.svg"
-                                data-desc="แอปพลิเคชันสำหรับจดบันทึกข้อความ ไอเดีย และรายการสิ่งที่ต้องทำ (To-Do List) มีฟังก์ชันเพิ่ม ลบ และแก้ไขข้อความ พร้อมระบบจัดเก็บข้อมูลลงใน LocalStorage ทำให้ข้อมูลไม่สูญหายเมื่อปิดหรือรีเฟรชหน้าเบราว์เซอร์">
-                                <img src="images/project-note.svg" alt="แอปสมุดบันทึก" class="project-thumb">
-                                <span class="project-tag tag-app">แอปพลิเคชัน</span>
-                                <h3 class="project-title">แอปสมุดบันทึก (Note App)</h3>
-                                <p class="project-desc">แอปพลิเคชันจดบันทึกข้อมูลประจำวัน
-                                    พร้อมระบบจัดเก็บและค้นหาบันทึกได้อย่างรวดเร็ว</p>
-                                <button type="button" class="btn-details">ดูรายละเอียด</button>
-                            </article>
+                <!-- ชิ้นที่ 3: แอปสมุดบันทึก -->
+                <article class="project-card"
+                    data-category="app"
+                    data-title="แอปสมุดบันทึก (Note App)"
+                    data-category-label="แอปพลิเคชัน"
+                    data-category-class="tag-app"
+                    data-image="images/project-note.svg"
+                    data-desc="แอปพลิเคชันสำหรับจดบันทึกข้อความ ไอเดีย และรายการสิ่งที่ต้องทำ (To-Do List) มีฟังก์ชันเพิ่ม ลบ และแก้ไขข้อความ พร้อมระบบจัดเก็บข้อมูลลงใน LocalStorage ทำให้ข้อมูลไม่สูญหายเมื่อปิดหรือรีเฟรชหน้าเบราว์เซอร์">
+                    <img src="images/project-note.svg" alt="แอปสมุดบันทึก" class="project-thumb">
+                    <span class="project-tag tag-app">แอปพลิเคชัน</span>
+                    <h3 class="project-title">แอปสมุดบันทึก (Note App)</h3>
+                    <p class="project-desc">แอปพลิเคชันจดบันทึกข้อมูลประจำวัน พร้อมระบบจัดเก็บและค้นหาบันทึกได้อย่างรวดเร็ว</p>
+                    <button type="button" class="btn-details">ดูรายละเอียด</button>
+                </article>
 
-                                <article class="project-card" data-category="app"
-                                    data-title="แอปคำนวณเกรดเฉลี่ย (GPA Calculator)" data-category-label="แอปพลิเคชัน"
-                                    data-category-class="tag-app" data-image="images/project-gpa.svg"
-                                    data-desc="เว็บแอปพลิเคชันช่วยคำนวณผลการเรียนเฉลี่ยประจำภาคการศึกษา (GPA) และเกรดเฉลี่ยสะสม (GPAX) โดยผู้ใช้สามารถเพิ่มรายวิชา จำนวนหน่วยกิต และเกรดที่ได้รับ เพื่อประมวลผลลัพธ์ได้อย่างแม่นยำ พร้อมฟังก์ชันจำลองและคาดการณ์เกรดเป้าหมายในอนาคต">
-                                    <img src="images/project-gpa.svg" alt="แอปคำนวณเกรดเฉลี่ย" class="project-thumb">
-                                    <span class="project-tag tag-app">แอปพลิเคชัน</span>
-                                    <h3 class="project-title">แอปคำนวณเกรดเฉลี่ย (GPA Calculator)</h3>
-                                    <p class="project-desc">
-                                        เครื่องมือช่วยคำนวณเกรดเฉลี่ยสะสมและวางแผนผลการเรียนสำหรับนักเรียนนักศึกษา</p>
-                                    <button type="button" class="btn-details">ดูรายละเอียด</button>
-                                </article>
+                <!-- ชิ้นที่ 4: แอปคำนวณเกรดเฉลี่ย -->
+                <article class="project-card"
+                    data-category="app"
+                    data-title="แอปคำนวณเกรดเฉลี่ย (GPA Calculator)"
+                    data-category-label="แอปพลิเคชัน"
+                    data-category-class="tag-app"
+                    data-image="images/project-gpa.svg"
+                    data-desc="เว็บแอปพลิเคชันช่วยคำนวณผลการเรียนเฉลี่ยประจำภาคการศึกษา (GPA) และเกรดเฉลี่ยสะสม (GPAX) โดยผู้ใช้สามารถเพิ่มรายวิชา จำนวนหน่วยกิต และเกรดที่ได้รับ เพื่อประมวลผลลัพธ์ได้อย่างแม่นยำ พร้อมฟังก์ชันจำลองและคาดการณ์เกรดเป้าหมายในอนาคต">
+                    <img src="images/project-gpa.svg" alt="แอปคำนวณเกรดเฉลี่ย" class="project-thumb">
+                    <span class="project-tag tag-app">แอปพลิเคชัน</span>
+                    <h3 class="project-title">แอปคำนวณเกรดเฉลี่ย (GPA Calculator)</h3>
+                    <p class="project-desc">เครื่องมือช่วยคำนวณเกรดเฉลี่ยสะสมและวางแผนผลการเรียนสำหรับนักเรียนนักศึกษา</p>
+                    <button type="button" class="btn-details">ดูรายละเอียด</button>
+                </article>
 
-                                    ออกแบบแอปส่งอาหาร -->
-                                    <article class="project-card" data-category="design"
-                                        data-title="UI/UX ออกแบบแอปส่งอาหาร" data-category-label="ออกแบบ"
-                                        data-category-class="tag-design" data-image="images/project-food.svg"
-                                        data-desc="โครงงานออกแบบ User Interface และ User Experience สำหรับแอปพลิเคชันบริการส่งอาหาร (Food Delivery) โดยทำการศึกษาพฤติกรรมผู้ใช้ ออกแบบ Wireframe และสร้าง Interactive Prototype บน Figma โดยเน้นการจัดวางที่เข้าใจง่ายและขั้นตอนการสั่งอาหารที่สะดวก รวดเร็ว">
-                                        <img src="images/project-food.svg" alt="UI/UX ออกแบบแอปส่งอาหาร"
-                                            class="project-thumb">
-                                        <span class="project-tag tag-design">ออกแบบ</span>
-                                        <h3 class="project-title">UI/UX ออกแบบแอปส่งอาหาร</h3>
-                                        <p class="project-desc">
-                                            ออกแบบหน้าจอและประสบการณ์ผู้ใช้งานสำหรับแอปพลิเคชันเดลิเวอรี่ด้วยโปรแกรม
-                                            Figma</p>
-                                        <button type="button" class="btn-details">ดูรายละเอียด</button>
-                                    </article>
+                <!-- ชิ้นที่ 5: UI/UX ออกแบบแอปส่งอาหาร -->
+                <article class="project-card"
+                    data-category="design"
+                    data-title="UI/UX ออกแบบแอปส่งอาหาร"
+                    data-category-label="ออกแบบ"
+                    data-category-class="tag-design"
+                    data-image="images/project-food.svg"
+                    data-desc="โครงงานออกแบบ User Interface และ User Experience สำหรับแอปพลิเคชันบริการส่งอาหาร (Food Delivery) โดยทำการศึกษาพฤติกรรมผู้ใช้ ออกแบบ Wireframe และสร้าง Interactive Prototype บน Figma โดยเน้นการจัดวางที่เข้าใจง่ายและขั้นตอนการสั่งอาหารที่สะดวก รวดเร็ว">
+                    <img src="images/project-food.svg" alt="UI/UX ออกแบบแอปส่งอาหาร" class="project-thumb">
+                    <span class="project-tag tag-design">ออกแบบ</span>
+                    <h3 class="project-title">UI/UX ออกแบบแอปส่งอาหาร</h3>
+                    <p class="project-desc">ออกแบบหน้าจอและประสบการณ์ผู้ใช้งานสำหรับแอปพลิเคชันเดลิเวอรี่ด้วยโปรแกรม Figma</p>
+                    <button type="button" class="btn-details">ดูรายละเอียด</button>
+                </article>
 
-                                        โปสเตอร์ประชาสัมพันธ์กิจกรรม -->
-                                        <article class="project-card" data-category="design"
-                                            data-title="โปสเตอร์ประชาสัมพันธ์กิจกรรม" data-category-label="ออกแบบ"
-                                            data-category-class="tag-design" data-image="images/project-poster.svg"
-                                            data-desc="ผลงานการออกแบบกราฟิกโปสเตอร์ประชาสัมพันธ์งานสัปดาห์กิจกรรมและเปิดบ้านชมรม ใช้หลักการจัดองค์ประกอบภาพ (Visual Hierarchy), การจับคู่สี (Color Palette) และ Typography ที่โดดเด่นเพื่อดึงดูดสายตาและสื่อสารข้อมูลได้อย่างมีประสิทธิภาพ">
-                                            <img src="images/project-poster.svg" alt="โปสเตอร์ประชาสัมพันธ์กิจกรรม"
-                                                class="project-thumb">
-                                            <span class="project-tag tag-design">ออกแบบ</span>
-                                            <h3 class="project-title">โปสเตอร์ประชาสัมพันธ์กิจกรรม</h3>
-                                            <p class="project-desc">
-                                                ออกแบบสื่อกราฟิกและโปสเตอร์โปรโมทกิจกรรมประจำปีของชมรมและสถาบัน</p>
-                                            <button type="button" class="btn-details">ดูรายละเอียด</button>
-                                        </article>
+                <!-- ชิ้นที่ 6: โปสเตอร์ประชาสัมพันธ์กิจกรรม -->
+                <article class="project-card"
+                    data-category="design"
+                    data-title="โปสเตอร์ประชาสัมพันธ์กิจกรรม"
+                    data-category-label="ออกแบบ"
+                    data-category-class="tag-design"
+                    data-image="images/project-poster.svg"
+                    data-desc="ผลงานการออกแบบกราฟิกโปสเตอร์ประชาสัมพันธ์งานสัปดาห์กิจกรรมและเปิดบ้านชมรม ใช้หลักการจัดองค์ประกอบภาพ (Visual Hierarchy), การจับคู่สี (Color Palette) และ Typography ที่โดดเด่นเพื่อดึงดูดสายตาและสื่อสารข้อมูลได้อย่างมีประสิทธิภาพ">
+                    <img src="images/project-poster.svg" alt="โปสเตอร์ประชาสัมพันธ์กิจกรรม" class="project-thumb">
+                    <span class="project-tag tag-design">ออกแบบ</span>
+                    <h3 class="project-title">โปสเตอร์ประชาสัมพันธ์กิจกรรม</h3>
+                    <p class="project-desc">ออกแบบสื่อกราฟิกและโปสเตอร์โปรโมทกิจกรรมประจำปีของชมรมและสถาบัน</p>
+                    <button type="button" class="btn-details">ดูรายละเอียด</button>
+                </article>
             </div>
         </section>
     </main>
 
     <!-- หน้าต่างแสดงรายละเอียดผลงาน (Project Details Modal) -->
-    <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"
-        aria-hidden="true">
+    <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
         <div class="modal-overlay" id="modalOverlay"></div>
         <div class="modal-container">
             <button type="button" class="modal-close" id="modalCloseBtn" aria-label="ปิดหน้าต่าง">&times;</button>

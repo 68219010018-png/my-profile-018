@@ -4,6 +4,7 @@
  * 1. Greeting System (ระบบทักทาย)
  * 2. Project Filter System (ระบบกรองผลงาน)
  * 3. Project Details Modal System (ระบบหน้าต่างแสดงรายละเอียดผลงาน)
+ * 4. Registration Form System (ระบบจัดการแบบฟอร์มสมัครสมาชิก)
  * ==========================================================================
  */
 
@@ -128,3 +129,58 @@ document.addEventListener('keydown', function (e) {
         closeModal();
     }
 });
+
+// ==========================================================================
+// 4. ระบบจัดการแบบฟอร์มสมัครสมาชิก (Registration Form System)
+// ==========================================================================
+const registerForm = document.getElementById('registerForm');
+const registerResult = document.getElementById('registerResult');
+
+if (registerForm && registerResult) {
+    registerForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        const formData = new FormData(registerForm);
+        const fullname = formData.get('fullname') || '-';
+        const email = formData.get('email') || '-';
+        const phone = formData.get('phone') || '-';
+        const birthdate = formData.get('birthdate') || '-';
+        const gender = formData.get('gender') || '-';
+        const hobbies = formData.getAll('hobbies');
+        const education = formData.get('education') || '-';
+
+        // ล้างผลลัพธ์เดิมและสร้างข้อความยืนยันการสมัครสมาชิก
+        registerResult.textContent = '';
+
+        const heading = document.createElement('h2');
+        heading.textContent = 'สมัครสมาชิกสำเร็จ';
+        registerResult.appendChild(heading);
+
+        const summaryRows = [
+            ['ชื่อ-นามสกุล', fullname],
+            ['อีเมล', email],
+            ['เบอร์โทรศัพท์', phone],
+            ['วันเดือนปีเกิด', birthdate],
+            ['เพศ', gender],
+            ['งานอดิเรก', hobbies.length > 0 ? hobbies.join(', ') : 'ไม่ได้ระบุ'],
+            ['ระดับการศึกษา', education]
+        ];
+
+        summaryRows.forEach(([label, value]) => {
+            const p = document.createElement('p');
+            const strong = document.createElement('strong');
+            strong.textContent = `${label}: `;
+            p.appendChild(strong);
+            p.appendChild(document.createTextNode(String(value)));
+            registerResult.appendChild(p);
+        });
+
+        registerResult.classList.remove('hidden');
+        registerResult.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    registerForm.addEventListener('reset', function () {
+        registerResult.classList.add('hidden');
+        registerResult.textContent = '';
+    });
+}
